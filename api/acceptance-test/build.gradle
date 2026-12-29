@@ -1,0 +1,20 @@
+dependencies {
+    testImplementation project(':auth:auth-mock')
+    testImplementation project(':auth:auth-application')
+    testImplementation project(':auth:auth-web-adaptor')
+    testImplementation project(':core:id-generator:id-generator-starter')
+    testImplementation project(':core:data')
+    testImplementation project(':survey:survey-domain')
+    testImplementation project(':survey:survey-jpa-adaptor')
+    testImplementation project(':survey:survey-web-adaptor')
+    testImplementation project(':user:user-domain')
+    testImplementation project(':user:user-application')
+    testImplementation project(':user:user-jpa-adapter')
+    testImplementation project(':user:user-web-adaptor')
+    testImplementation project(':gallery')
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-web'
+    testImplementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    testImplementation 'com.h2database:h2:2.1.214'
+    testImplementation 'org.flywaydb:flyway-core:9.16.0'
+}
